@@ -1,0 +1,6 @@
+{
+  "name": "Blog App",
+  "description": "A simple blog and user management system with authentication, user profiles, dashboard, and role-based access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
